@@ -1,0 +1,1 @@
+What does a sidebar do? This editor seems completely inappropriate for what I expected a "sidebar" to be.
