@@ -4,5 +4,5 @@ It isn't very flesh out --yet-- but we will be starting with some pages that cov
 
 #Table of Contents
 1. [[Home|Home]]
-2. [[Development Practices|Development Practices]]
-   * [[Instance Methods|Instance Methods]]
+1. [[Development Practices|Development Practices]]
+   1. [[Instance Methods|Instance Methods]]
