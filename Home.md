@@ -4,5 +4,5 @@ It isn't very flesh out --yet-- but we will be starting with some pages that cov
 
 #Table of Contents
 1. [[Home|Home]]
-2. [Development Practices](https://github.com/WesCourtney44/1945-TypeScript-Clone/wiki/Development-Practices)
+2. [[Development Practices|Development Practices]]
    * [Instance Methods](https://github.com/WesCourtney44/1945-TypeScript-Clone/wiki/Instance-Methods)
